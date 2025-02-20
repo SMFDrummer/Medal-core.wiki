@@ -7,6 +7,14 @@ enum class GameHost(val url: String)
 enum class TalkwebHost(val url: String)
 ```
 
-## 用法
+## 使用
 
 核心内置
+
+## 调用
+
+```kotlin
+config.host // only for GameHost
+```
+
+详见：[PlatformConfig](PlatformConfig)
