@@ -23,10 +23,18 @@ enum class Channel(
 
 > `version`：版本号
 
-## 用法
+## 使用
 
 ```kotlin
 platformManager.switchToAndroid(channel: Channel)
 ```
 
 详见：[PlatformManager](PlatformManager)
+
+## 调用
+
+```kotlin
+config.channel
+```
+
+详见：[PlatformConfig](PlatformConfig)
